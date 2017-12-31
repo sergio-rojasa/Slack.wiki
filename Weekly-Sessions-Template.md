@@ -2,7 +2,7 @@ Mentor/Apprentice weekly meeting notes
 
 ### Create new page for each week. 
 
-**Page Title:** 3.1 Weekly Session (mm/dd/yy), 3.2 Weekly Session (mm/dd/yy), etc. 
+**Page Title:** 4.1 Weekly Session (mm/dd/yy), 4.2 Weekly Session (mm/dd/yy), etc. 
 
 # Template
 
